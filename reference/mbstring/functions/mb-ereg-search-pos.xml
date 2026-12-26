@@ -5,6 +5,10 @@
   <refname>mb_ereg_search_pos</refname>
   <refpurpose>Returns position and length of a matched part of the multibyte regular expression for a predefined multibyte string</refpurpose>
  </refnamediv>
+
+ <refsynopsisdiv>
+  &warn.deprecated.function-8-6-0;
+ </refsynopsisdiv>
    
  <refsect1 role="description">
   &reftitle.description;
@@ -72,6 +76,13 @@
       </row>
      </thead>
      <tbody>
+      <row>
+       <entry>8.6.0</entry>
+       <entry>
+        This function has been deprecated,
+        because the underlying library is no longer maintained.
+       </entry>
+      </row>
       <row>
        <entry>8.0.0</entry>
        <entry>

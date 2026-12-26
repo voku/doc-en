@@ -5,6 +5,10 @@
   <refname>mb_ereg_search_setpos</refname>
   <refpurpose>Set start point of next regular expression match</refpurpose>
  </refnamediv>
+
+ <refsynopsisdiv>
+  &warn.deprecated.function-8-6-0;
+ </refsynopsisdiv>
    
  <refsect1 role="description">
   &reftitle.description;
@@ -58,6 +62,13 @@
      </row>
     </thead>
     <tbody>
+     <row>
+      <entry>8.6.0</entry>
+      <entry>
+       This function has been deprecated,
+       because the underlying library is no longer maintained.
+      </entry>
+     </row>
      <row>
       <entry>7.1.0</entry>
       <entry>

@@ -5,6 +5,10 @@
   <refname>mb_ereg</refname>
   <refpurpose>Regular expression match with multibyte support</refpurpose>
  </refnamediv>
+
+ <refsynopsisdiv>
+  &warn.deprecated.function-8-6-0;
+ </refsynopsisdiv>
    
  <refsect1 role="description">
   &reftitle.description;
@@ -81,6 +85,13 @@
      </row>
     </thead>
     <tbody>
+     <row>
+      <entry>8.6.0</entry>
+      <entry>
+       This function has been deprecated,
+       because the underlying library is no longer maintained.
+      </entry>
+     </row>
      <row>
       <entry>8.0.0</entry>
       <entry>
