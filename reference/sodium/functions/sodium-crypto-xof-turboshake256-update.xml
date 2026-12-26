@@ -14,7 +14,7 @@
    <methodparam><type>string</type><parameter>message</parameter></methodparam>
   </methodsynopsis>
   <simpara>
-   Adds the next part of the message. This is only possible until
+   Adds the next part of the message. All parts must be added before
    <function>sodium_crypto_xof_turboshake256_squeeze</function> is called for
    the first time.
   </simpara>

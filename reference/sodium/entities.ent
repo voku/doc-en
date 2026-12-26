@@ -118,7 +118,9 @@
 <entity name="ext.sodium.xof-update-error">
  <simpara>
   Throws a <exceptionname>SodiumException</exceptionname> if a part of the
-  output was already read from <parameter>state</parameter>.
+  output was already read from <parameter>state</parameter>. libsodium 1.0.21
+  does not report this error. In both cases, <parameter>state</parameter> must
+  not be used any longer.
  </simpara>
 </entity>
 
