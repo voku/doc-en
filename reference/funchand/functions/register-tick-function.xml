@@ -63,6 +63,12 @@
      <row>
       <entry>8.6.0</entry>
       <entry>
+       The return type is &true; now; previously, it was <type>bool</type>.
+      </entry>
+     </row>
+     <row>
+      <entry>8.6.0</entry>
+      <entry>
        Now has a return type of <type>true</type> instead of
        <type>bool</type>.
       </entry>
