@@ -1396,6 +1396,118 @@
     </simpara>
    </listitem>
   </varlistentry>
+  <varlistentry xml:id="constant.eai-addrfamily">
+   <term>
+    <constant>EAI_ADDRFAMILY</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The host has no address in the requested address family.
+     Equal to <constant>EAI_FAMILY</constant> if the platform has no separate
+     code for it.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
+  <varlistentry xml:id="constant.eai-again">
+   <term>
+    <constant>EAI_AGAIN</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The name server reported a temporary failure.
+     The lookup may succeed later.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
+  <varlistentry xml:id="constant.eai-badflags">
+   <term>
+    <constant>EAI_BADFLAGS</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The <literal>ai_flags</literal> hint has an invalid value.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
+  <varlistentry xml:id="constant.eai-fail">
+   <term>
+    <constant>EAI_FAIL</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The name server reported a permanent failure.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
+  <varlistentry xml:id="constant.eai-family">
+   <term>
+    <constant>EAI_FAMILY</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The address family of the <literal>ai_family</literal> hint is not supported.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
+  <varlistentry xml:id="constant.eai-nodata">
+   <term>
+    <constant>EAI_NODATA</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The host exists, but it has no address.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
+  <varlistentry xml:id="constant.eai-noname">
+   <term>
+    <constant>EAI_NONAME</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The host or the service is unknown.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
+  <varlistentry xml:id="constant.eai-service">
+   <term>
+    <constant>EAI_SERVICE</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The service is unknown, or it is not available for the socket type of the
+     <literal>ai_socktype</literal> hint.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
+  <varlistentry xml:id="constant.eai-socktype">
+   <term>
+    <constant>EAI_SOCKTYPE</constant>
+    (<type>int</type>)
+   </term>
+   <listitem>
+    <simpara>
+     The socket type of the <literal>ai_socktype</literal> hint is not supported.
+    </simpara>
+    &ext.sockets.eai-lookup;
+   </listitem>
+  </varlistentry>
  </variablelist>
 
  <simpara>
@@ -2697,33 +2809,6 @@
     </simpara>
    </listitem>
   </varlistentry>
-  <varlistentry xml:id="constant.eai-addrfamily">
-   <term>
-    <constant>EAI_ADDRFAMILY</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The host has no address in the requested address family.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
-   </listitem>
-  </varlistentry>
-  <varlistentry xml:id="constant.eai-again">
-   <term>
-    <constant>EAI_AGAIN</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The name server reported a temporary failure.
-     The lookup may succeed later.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
-   </listitem>
-  </varlistentry>
   <varlistentry xml:id="constant.eai-alldone">
    <term>
     <constant>EAI_ALLDONE</constant>
@@ -2732,22 +2817,8 @@
    <listitem>
     <simpara>
      All asynchronous requests are already done.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
     </simpara>
-   </listitem>
-  </varlistentry>
-  <varlistentry xml:id="constant.eai-badflags">
-   <term>
-    <constant>EAI_BADFLAGS</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The <literal>ai_flags</literal> hint has an invalid value.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
+    &ext.sockets.eai-asynchronous;
    </listitem>
   </varlistentry>
   <varlistentry xml:id="constant.eai-canceled">
@@ -2758,35 +2829,8 @@
    <listitem>
     <simpara>
      The asynchronous request was canceled.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
     </simpara>
-   </listitem>
-  </varlistentry>
-  <varlistentry xml:id="constant.eai-fail">
-   <term>
-    <constant>EAI_FAIL</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The name server reported a permanent failure.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
-   </listitem>
-  </varlistentry>
-  <varlistentry xml:id="constant.eai-family">
-   <term>
-    <constant>EAI_FAMILY</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The address family of the <literal>ai_family</literal> hint is not supported.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
+    &ext.sockets.eai-asynchronous;
    </listitem>
   </varlistentry>
   <varlistentry xml:id="constant.eai-idn-encode">
@@ -2797,9 +2841,8 @@
    <listitem>
     <simpara>
      The internationalized domain name could not be encoded.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
     </simpara>
+    &ext.sockets.eai-lookup;
    </listitem>
   </varlistentry>
   <varlistentry xml:id="constant.eai-inprogress">
@@ -2810,9 +2853,8 @@
    <listitem>
     <simpara>
      The asynchronous request is still in progress.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
     </simpara>
+    &ext.sockets.eai-asynchronous;
    </listitem>
   </varlistentry>
   <varlistentry xml:id="constant.eai-intr">
@@ -2822,36 +2864,9 @@
    </term>
    <listitem>
     <simpara>
-     A signal interrupted the lookup.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
+     A signal interrupted the wait for the asynchronous requests.
     </simpara>
-   </listitem>
-  </varlistentry>
-  <varlistentry xml:id="constant.eai-nodata">
-   <term>
-    <constant>EAI_NODATA</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The host exists, but it has no address.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
-   </listitem>
-  </varlistentry>
-  <varlistentry xml:id="constant.eai-noname">
-   <term>
-    <constant>EAI_NONAME</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The host or the service is unknown.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
+    &ext.sockets.eai-asynchronous;
    </listitem>
   </varlistentry>
   <varlistentry xml:id="constant.eai-notcanceled">
@@ -2862,9 +2877,8 @@
    <listitem>
     <simpara>
      The asynchronous request could not be canceled.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
     </simpara>
+    &ext.sockets.eai-asynchronous;
    </listitem>
   </varlistentry>
   <varlistentry xml:id="constant.eai-overflow">
@@ -2875,34 +2889,8 @@
    <listitem>
     <simpara>
      A buffer for the result was too small.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
-   </listitem>
-  </varlistentry>
-  <varlistentry xml:id="constant.eai-service">
-   <term>
-    <constant>EAI_SERVICE</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The service is unknown, or it is not available for the socket type of the
-     <literal>ai_socktype</literal> hint.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
-    </simpara>
-   </listitem>
-  </varlistentry>
-  <varlistentry xml:id="constant.eai-socktype">
-   <term>
-    <constant>EAI_SOCKTYPE</constant>
-    (<type>int</type>)
-   </term>
-   <listitem>
-    <simpara>
-     The socket type of the <literal>ai_socktype</literal> hint is not supported.
-     Error code of <function>socket_addrinfo_lookup</function>.
+     Only for the C function <literal>getnameinfo</literal>, whose error codes
+     PHP does not return.
      Available as of PHP 8.6.0.
     </simpara>
    </listitem>
@@ -2915,9 +2903,8 @@
    <listitem>
     <simpara>
      Another system error occurred.
-     Error code of <function>socket_addrinfo_lookup</function>.
-     Available as of PHP 8.6.0.
     </simpara>
+    &ext.sockets.eai-lookup;
    </listitem>
   </varlistentry>
   <varlistentry xml:id="constant.fil-attach">
