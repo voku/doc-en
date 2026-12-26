@@ -78,13 +78,7 @@
      </row>
     </thead>
     <tbody>
-     <row>
-      <entry>8.6.0</entry>
-      <entry>
-       This function has been deprecated,
-       because the underlying library is no longer maintained.
-      </entry>
-     </row>
+     &ext.mbstring.changelog.mbregex-deprecated;
     </tbody>
    </tgroup>
   </informaltable>

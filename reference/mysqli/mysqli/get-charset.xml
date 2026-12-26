@@ -93,7 +93,8 @@
       <entry>
        Both <methodname>mysqli::get_charset</methodname> and
        <function>mysqli_get_charset</function> are now deprecated.
-       Use <function>mysqli_character_set_name</function> instead.
+       Use <function>mysqli_character_set_name</function> to get the name of the
+       character set.
       </entry>
      </row>
     </tbody>
