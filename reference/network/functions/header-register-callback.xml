@@ -64,12 +64,7 @@
      </row>
     </thead>
     <tbody>
-     <row>
-      <entry>8.6.0</entry>
-      <entry>
-       The return type is &true; now; previously, it was <type>bool</type>.
-      </entry>
-     </row>
+     &return.type.true.86;
      <row>
       <entry>8.6.0</entry>
       <entry>
